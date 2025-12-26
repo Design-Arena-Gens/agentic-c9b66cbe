@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.header {
+  background: linear-gradient(135deg, #2c5f2d 0%, #97cc04 100%);
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.header p {
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+.content {
+  padding: 40px;
+}
+
+.question-section {
+  margin-bottom: 30px;
+}
+
+.question-section h2 {
+  color: #2c5f2d;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.options {
+  display: grid;
+  gap: 10px;
+}
+
+.option {
+  padding: 15px 20px;
+  background: #f8f9fa;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.option:hover {
+  background: #e8f5e9;
+  border-color: #4caf50;
+  transform: translateX(5px);
+}
+
+.option.selected {
+  background: #4caf50;
+  color: white;
+  border-color: #4caf50;
+}
+
+.button {
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(135deg, #4caf50 0%, #2c5f2d 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(76, 175, 80, 0.4);
+}
+
+.button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.result {
+  background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+  padding: 30px;
+  border-radius: 15px;
+  margin-top: 30px;
+}
+
+.result h2 {
+  color: #e65100;
+  font-size: 2rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.tea-name {
+  font-size: 1.8rem;
+  color: #2c5f2d;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.result p {
+  color: #5d4037;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  font-size: 1.05rem;
+}
+
+.result strong {
+  color: #d84315;
+}
+
+.reset-button {
+  background: linear-gradient(135deg, #ff6f00 0%, #e65100 100%);
+  margin-top: 20px;
+}
+
+.emoji {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
